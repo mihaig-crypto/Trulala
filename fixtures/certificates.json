@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cert_1",
+    "subject": "CN=astro.com",
+    "issuer": "Let's Encrypt",
+    "domains": ["astro.com", "www.astro.com"],
+    "not_after": "2026-07-10",
+    "spki_pin": "pin-good-1"
+  },
+  {
+    "id": "cert_2",
+    "subject": "CN=evil.com",
+    "issuer": "Unknown CA",
+    "domains": ["evil.com"],
+    "not_after": "2026-06-20",
+    "spki_pin": "pin-bad"
+  },
+  {
+    "id": "cert_3",
+    "subject": "CN=api.astro.com",
+    "issuer": "Let's Encrypt",
+    "domains": ["api.astro.com"],
+    "not_after": "2026-12-01",
+    "spki_pin": "pin-good-2"
+  }
+]
